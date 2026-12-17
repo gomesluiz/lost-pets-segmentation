@@ -162,4 +162,4 @@ Best regards,
 
 Luiz Alberto Ferreira Gomes
 
-LinkedIn: https://www.linkedin.com/in/luizafgomes/
+LinkedIn: https://www.linkedin.com/in/gomesluiz/
